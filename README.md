@@ -1,9 +1,21 @@
 ---
 author: Nicola F. Müller
-level: Professional
 title: AIM in StarBeast2 v0.15.2 Tutorial
 subtitle: Inferring species trees and gene flow from multiple loci
-beastversion: 2.5.2
+beastversion_tutorial: 2.5.2
+workflow: Advanced analysis
+status: current
+keywords:
+- multispecies coalescent
+- migration
+- population structure
+- gene flow
+packages:
+- StarBEAST2
+- CoupledMCMC
+domains:
+- population genetics
+- macroevolution
 ---
 
 
